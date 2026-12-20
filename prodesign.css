@@ -1,0 +1,231 @@
+/* CONFIGURACIÓ GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f4;
+    color: #252525;
+    line-height: 1.6;
+}
+
+/* CAPÇALERA */
+
+header {
+    background-color: #202c38;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+header p {
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+/* CONTINGUT PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* APARTAT INICI */
+
+#inici {
+    background-color: white;
+    padding: 50px 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#inici h2 {
+    color: #202c38;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+#inici p {
+    font-size: 18px;
+}
+/* MENU DE NAVEGACIO */
+
+nav {
+    background-color: #34495e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #40a9ff;
+}
+/* SECCIONS DE LA WEB */
+
+#serveis,
+#qui-som,
+#localitzacio,
+#contacte {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+/* TARGETES DELS SERVEIS */
+
+.llista-serveis {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.llista-serveis article {
+    flex: 1;
+    min-width: 220px;
+    background-color: #f1f2f4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.llista-serveis article h3 {
+    margin-top: 0;
+    color: #202c38;
+}
+/* TÍTOLS DELS APARTATS */
+
+main section h2 {
+    color: #202c38;
+    font-size: 26px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e5e9ed;
+    margin-bottom: 20px;
+}
+/* EFECTE DE LES TARGETES */
+
+.llista-serveis article {
+    transition: 0.3s;
+}
+
+.llista-serveis article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px #d4dbe2;
+}
+/* PEU DE PÀGINA */
+
+footer {
+    background-color: #202c38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+/* QUI SOM */
+
+#qui-som {
+    border-left: 5px solid #40a9ff;
+}
+
+#qui-som p {
+    font-size: 17px;
+    max-width: 850px;
+}
+/* LOCALITZACIÓ */
+#localitzacio {
+    border-left: 5px solid #34495e;
+}
+
+#localitzacio p {
+    font-size: 17px;
+    max-width: 850px;
+}
+/* DISSENY RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 10px;
+    }
+
+    #inici,
+    #serveis,
+    #qui-som,
+    #localitzacio,
+    #contacte {
+        padding: 20px;
+    }
+}
+/* BARRA DE COOKIES */
+#cookies {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #202c38;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 1000;
+}
+
+#cookies p {
+    margin: 0;
+}
+
+#acceptar-cookies {
+    background-color: #40a9ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#acceptar-cookies:hover {
+    background-color: #248bd8;
+}
+/* COOKIES EN PANTALLES PETITES */
+@media (max-width: 600px) {
+    #cookies {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    #acceptar-cookies {
+        width: 100%;
+    }
+}
